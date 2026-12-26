@@ -1,1 +1,9 @@
-# fixxxo-share-website
+# Fixxxo Share website
+
+The website of Fixxxo Share. Static files with no build step: `index.html` at the root, ready for GitHub Pages, Cloudflare Pages or any web host.
+
+- Links, questions and story scenes are in `site.js`.
+- Texts and the price are in `index.html`: English in the element, Arabic in `data-ar`.
+- Colours and layout are in `style.css`.
+- The program screenshots use sample names and addresses.
+- Font: Zain (licence in `fonts/`). Icons: Lucide and Simple Icons (licences in `icons/`).

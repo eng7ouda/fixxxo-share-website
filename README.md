@@ -7,3 +7,5 @@ The website of Fixxxo Share. Static files with no build step: `index.html` at th
 - Colours and layout are in `style.css`.
 - The program screenshots use sample names and addresses.
 - Font: Zain (licence in `fonts/`). Icons: Lucide and Simple Icons (licences in `icons/`).
+
+The Receiver is downloaded from `files/`. For a new version replace the file and its link in `index.html`.

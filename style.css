@@ -257,3 +257,9 @@ nav{gap:12px;font-size:16px}
 .also ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
 .also li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 18px;font-weight:700}
 #reviews .btn{margin-top:26px}
+
+/* The program for the other direction, below the main download. */
+.extra{display:flex;align-items:center;gap:18px 28px;margin-top:28px;padding:20px 24px;border:1px solid #ffffff40;border-radius:16px;text-align:start}
+.extra .btn{--icon:url(icons/download.svg)}.extra>div{flex:1}.extra h3{margin:0 0 6px}.extra p{margin:0 0 6px}.extra .btn{flex:none}
+.tag{display:inline-block;padding:1px 10px;border-radius:99px;background:#ffde7a;color:#2b1a5e;font-size:.8rem;font-weight:700;vertical-align:middle}
+@media(max-width:720px){.extra{flex-direction:column;align-items:stretch}}

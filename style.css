@@ -359,3 +359,4 @@ nav.open a{padding:12px 0;border-bottom:1px solid var(--line)}nav.open a:last-ch
 [dir=rtl] footer .logo{margin-inline:0;margin-left:auto}
 [dir=rtl] footer p{text-align:right}
 @media(max-width:760px){.who button{font-size:16px;gap:4px;padding-inline:2px}}
+@media(min-width:1001px) and (max-width:1300px){#scenes button{font-size:14px;gap:3px;padding-inline:0}.who button{font-size:16px}}

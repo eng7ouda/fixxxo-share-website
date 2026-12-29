@@ -1,22 +1,24 @@
 {
   // Everything that may change later is here: links, price list, scenes and questions.
+  // The message a visitor's WhatsApp opens with. Change the price here and in index.html (#price).
+  const ORDER = 'Fixxxo Share 20$\n1100 جنيه مصري';
   const LINKS = {
     download: 'https://drive.google.com/drive/folders/1yKOGQNR347JGIAxy3UJVMV4KC6ubQyv8',
-    whatsapp: 'https://wa.me/201124825067',
+    whatsapp: 'https://wa.me/201124825067?text=' + encodeURIComponent(ORDER),
     feedback: {ar: "https://wa.me/201124825067?text="+encodeURIComponent("تجربتي مع Fixxxo Share كانت "), en: "https://wa.me/201124825067?text=My%20experience%20with%20Fixxxo%20Share%20was%20"},
-    buy: {en: 'https://wa.me/201124825067?text=' + encodeURIComponent('Hi, I want to subscribe to Fixxxo Share'), ar: 'https://wa.me/201124825067?text=' + encodeURIComponent('السلام عليكم، عايز أشترك في Fixxxo Share')},
+    buy: 'https://wa.me/201124825067?text=' + encodeURIComponent(ORDER),
     reseller: 'https://wa.me/201124825067?text=' + encodeURIComponent('Hi, I want to become a Fixxxo reseller'),
     telegram: 'https://t.me/+ITNEx6EZ0lk1NDdk',
-    staticip: 'https://ip.fixxxo.com/',
+    staticip: 'static-ip/',
   };
   // Label, caption, customer's line, technician's line, next action.
   const SCENES = [
     {ar:['الرسالة','العميل بيطلب مساعدة من الفني.','الموبايل بيهنّج بعد التحديث، ممكن تساعدني؟','أكيد! هبعتلك عنوان الاتصال.','ابعت الـ IP'],en:['Help','The customer asks for help.','My phone freezes after updating. Can you help?','Sure! I’ll send my address.','Send IP']},
     {right:true,ar:['العنوان','العميل يكتب العنوان في برنامج العميل ويدوس اتصال.','تمام، كتبت العنوان.','اكتب العنوان ده','وصّل USB'],en:['Address','Enter the address in the client app and press Connect.','Got it. Address entered!','Enter this address','Plug in USB']},
     {ar:['التوصيل','البرنامج بينقل اتصال الـ USB لجهاز الفني.','وصّلت الموبايل بالكمبيوتر.','ظهر عندي! سيب الكابل مكانه.','ابدأ الإصلاح'],en:['Connect','The USB connection reaches the technician’s PC.','I plugged it into my PC.','I see it! Keep it plugged in.','Start repair']},
-    {right:true,ar:['الإصلاح','الفني بيستخدم أدوات الصيانة على جهازه.','تمام، هستنى.','بصلّح مشكلة التحديث دلوقتي.','أنهِ الإصلاح'],en:['Repair','The technician uses local repair tools.','Okay, I’ll wait.','Fixing the update issue now.','Finish repair']},
+    {right:true,ar:['الإصلاح','الفني بيستخدم أدوات الصيانة على جهازه.','تمام، هستنى.','بصلّح مشكلة التحديث دلوقتي.','خلّص الإصلاح'],en:['Repair','The technician uses local repair tools.','Okay, I’ll wait.','Fixing the update issue now.','Finish repair']},
     {right:true,ar:['التجربة','الفني أنهى الجلسة والعميل بيجرّب الموبايل.','ثانية واحدة، هجرّبه.','خلصت! افصل الكابل وجرّب.','جرّب الموبايل'],en:['Test','The session ends. The customer tests the phone.','One second, let me try.','Done! Unplug it and test.','Test phone']},
-    {ar:['النجاح','الموبايل اشتغل والاتنين فرحانين!','اشتغل من غير تهنيج! تسلم إيدك.','مبروك يا باشا!','إعادة القصة'],en:['Success','The phone works again. Two happy faces!','No more freezing! Thanks!','Glad it worked!','Replay']}
+    {ar:['النجاح','الموبايل اشتغل والاتنين مبسوطين.','اشتغل من غير تهنيج! تسلم إيدك.','مبروك يا باشا!','إعادة القصة'],en:['Success','The phone works again. Two happy faces.','No more freezing! Thanks!','Glad it worked!','Replay']}
   ];
   const GETS = [['One permanent address', 'عنوان واحد ثابت'], ['Several customers at the same time', 'أكتر من عميل في نفس الوقت'], ['Both programs, in English and Arabic', 'البرنامجين، بالعربي والإنجليزي'], ['Move to a new PC by yourself, twice a month', 'تنقل اشتراكك لكمبيوتر جديد بنفسك، مرتين في الشهر']];
   const FAQ = [
@@ -136,10 +138,14 @@
     steps.forEach((b, i) => { b.lastChild.textContent = SCENES[i][lang][0]; });
     $('gets').replaceChildren(...GETS.map((g) => { const li = el('li'); li.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'; li.append(el('span', g[lang === 'ar' ? 1 : 0])); return li; }));
     $('questions').replaceChildren(...FAQ.map((f) => { const d = el('details'), at = lang === 'ar' ? 2 : 0; d.append(el('summary', f[at]), el('p', f[at + 1])); return d; }));
-    $('lang').textContent = lang === 'ar' ? 'English' : 'العربية'; $('lang').lang = lang === 'ar' ? 'en' : 'ar';
+    $('lang').textContent = lang === 'ar' ? 'English' : 'العربية'; $('lang').lang = lang === 'ar' ? 'en' : 'ar'; $('menu').setAttribute('aria-label', lang === 'ar' ? 'القائمة' : 'Menu');
     for (const name of new Set([...CLIENT, ...TECH])) { const i = new Image(); i.src = shot(name); kept.push(i); }
     renderScreens(); dialogue(); hold(); schedule();
   }
+  const menu = (open) => { $('nav').classList.toggle('open', open); $('menu').setAttribute('aria-expanded', open); };
+  $('menu').onclick = () => menu(!$('nav').classList.contains('open'));
+  $('nav').onclick = (e) => { if (e.target.closest('a')) menu(false); };
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') menu(false); });
   $('lang').onclick = () => { speak(lang === 'ar' ? 'en' : 'ar'); try { localStorage.setItem('lang', lang); } catch { /* Private window: the choice lasts for this visit. */ } };
   speak(lang); go(0); watch.observe($('stage'));
 }

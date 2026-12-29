@@ -142,10 +142,6 @@ footer [data-link],.points h3,.pair h3{display:flex;align-items:center;gap:9px}
 .points li:nth-child(4){--icon:url(icons/refresh-cw.svg)}
 .pair section:first-child{--icon:url(icons/monitor.svg)}
 .pair section:last-child{--icon:url(icons/smartphone.svg)}
-@keyframes downloadArrow{0%,65%,100%{transform:translateY(-2px)}32%{transform:translateY(3px)}}
-@media(prefers-reduced-motion:no-preference){
-:is([data-link=download],.pitch a[href="#download"])::before{animation:downloadArrow 1.45s ease-in-out infinite}
-}
 #stage image{cursor:zoom-in}
 #stage image:hover{outline:4px solid #64d6ff}
 .who{gap:7%}
@@ -253,9 +249,6 @@ nav{gap:12px;font-size:16px}
 .matrix td:before{content:attr(data-title);display:block;font-weight:700;color:#5624b6;margin-bottom:5px}
 .matrix td{border:1px solid #eeeafa}
 }
-.also{margin-block:26px 20px}
-.also ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
-.also li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 18px;font-weight:700}
 #reviews .btn{margin-top:26px}
 
 /* The program for the other direction, below the main download. */
@@ -263,3 +256,106 @@ nav{gap:12px;font-size:16px}
 .extra .btn{--icon:url(icons/download.svg)}.extra>div{flex:1}.extra h3{margin:0 0 6px}.extra p{margin:0 0 6px}.extra .btn{flex:none}
 .tag{display:inline-block;padding:1px 10px;border-radius:99px;background:#ffde7a;color:#2b1a5e;font-size:.8rem;font-weight:700;vertical-align:middle}
 @media(max-width:720px){.extra{flex-direction:column;align-items:stretch}}
+
+/* Polish, v11. One accent, two weights, one type scale (16 18 20 24 44 64), radii 8 12 16 20.
+   Design pass follows unslop by Damir Sokolovsky (@heydamir), CC BY 4.0. */
+:root{--soft:#f6f5fa;--line:#17122f1a;--ease:cubic-bezier(.22,1,.36,1)}
+h1,h2,h3,.pitch h1,.logo,.btn,.facts dt,summary,.gift,.price .num,.price .num small,nav,#lang{font-weight:700}
+h2{font-size:clamp(32px,3.4vw,44px)}
+.pitch h1{font-size:clamp(40px,4.4vw,64px);line-height:1.08}
+.lead,.pitch p,h3,.facts dt,summary{font-size:20px}
+.matrix table,.gift,nav,.who button,#act,#tell,.btn,#lang{font-size:18px}
+.points p,.three p,.facts dd,details p,.source{font-size:18px}
+.pair small,.extra small,#scenes button,.source,footer p{font-size:16px}
+.band{padding-block:clamp(56px,6.6vw,96px)}
+.band>.lead{margin-top:12px}
+
+header{border-color:var(--line)}
+#menu{display:none}
+#lang{min-height:44px;border-radius:12px;font-weight:700}
+
+/* Buttons: one filled, the rest quiet. */
+body .btn,body .go .btn{min-height:48px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);box-shadow:none;transition:background-color .15s var(--ease),border-color .15s var(--ease),transform .15s var(--ease)}
+body .btn:hover,body .go .btn:hover{background:#efedf7;filter:none}
+body .btn:active{transform:scale(.98)}
+body .go [data-link=buy]{background:var(--brand);border-color:var(--brand);color:#fff}
+body .go [data-link=buy]:hover{background:#4d1ab3}
+body .deep .btn,body .deep .go .btn{background:none;border-color:#ffffff40;color:#fff}
+body .deep .btn:hover,body .deep .go .btn:hover{background:#ffffff1a}
+body .deep .go [data-link=download]{background:#fff;border-color:#fff;color:var(--deep)}
+body .deep .go [data-link=download]:hover{background:#e6e0f7}
+#reviews .btn{margin:0;background:#fff;color:var(--ink);flex:none}
+
+.hero{background:var(--soft)}
+#story{border-color:var(--line);border-radius:20px;box-shadow:0 8px 24px #17122f0f}
+#scenes button,.who button,.tools button{border-radius:8px}
+#scenes{gap:4px}
+#act{background:#efebfb;color:#5124bc;font-weight:700}
+#act:hover{background:#e0d8f8}
+
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:32px 80px;align-items:center}
+.split .lead{margin-top:12px}
+.jump{display:inline-block;margin-top:20px;text-underline-offset:5px}
+#direct h3{margin:0 0 8px;color:var(--ink)}
+.without li{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:1px solid var(--line);color:var(--quiet)}
+.without li:last-child{border-bottom:1px solid var(--line)}
+.without li::before{content:"";width:20px;height:20px;flex:none;background:currentColor;mask:var(--icon) center/contain no-repeat}
+
+.points{gap:24px}.points h3,.price .num{color:var(--ink)}
+.points h3::before,.pair h3::before{width:20px;height:20px;color:var(--brand)}
+.pair h3::before{color:inherit}
+.shot{border-color:var(--line);box-shadow:none}
+
+/* The cable from the drawing links the customer's three steps. */
+.cable{counter-reset:step}
+.cable li{position:relative;padding:0;border-radius:0;counter-increment:step}
+.cable li::before{content:counter(step);display:grid;place-items:center;width:32px;height:32px;margin-bottom:16px;border-radius:50%;background:var(--brand);color:#fff;font-size:18px;font-weight:700;line-height:1}
+.cable li:not(:last-child)::after{content:"";position:absolute;top:14px;inset-inline-start:42px;inset-inline-end:-18px;height:4px;background:radial-gradient(circle,#17083f 2px,transparent 2.2px) 0 0/12px 4px repeat-x}
+
+.matrix{border-radius:16px;border-color:var(--line);box-shadow:none}
+.matrix thead{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.matrix thead th:nth-child(2){background:#f4f0fe;color:#5023aa}
+.matrix td:nth-child(2){background:#f4f0fe}
+.matrix tbody tr:nth-child(even){background:none}
+.matrix tbody tr+tr{border-top:1px solid var(--line)}
+.matrix :is(td,th){padding:16px 20px;text-align:start}
+.matrix th,.matrix .ok,.matrix .no{font-weight:700}
+.price{background:#fff}
+.price .num{font-size:clamp(80px,9vw,120px);letter-spacing:0}
+.pair section,.extra{border-radius:16px;padding:24px}
+.pair{gap:16px;margin-block:32px 24px!important}
+.pair section{background:#ffffff14}
+.extra{gap:16px 24px;margin-top:24px!important}
+.tag{padding:0;margin-inline-start:4px;background:none;color:#cfc3f2;font-size:16px;font-weight:400}
+.ask{display:flex;align-items:center;justify-content:space-between;gap:24px 48px}.ask .lead{margin-top:8px}
+
+details,details:last-child,.facts div{border-color:var(--line)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:20px;height:20px;flex:none;background:var(--quiet);mask:url(icons/chevron-down.svg) center/contain no-repeat;transition:transform .18s var(--ease)}
+[open]>summary::after{transform:rotate(180deg)}
+
+footer [data-link=whatsapp],footer [data-link=telegram],footer .fb{color:inherit}
+footer .fb{display:flex;align-items:center;gap:9px}
+footer a{text-decoration-color:#ffffff4d;text-underline-offset:5px}
+
+@media(max-width:1000px){.pitch{text-align:start}.platform,.pitch .go{justify-content:flex-start}}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+@media(max-width:760px){
+header>div{gap:8px}header .logo{margin-right:auto}
+#menu{display:grid;place-items:center;order:3;width:44px;height:44px;padding:0;border:0;border-radius:12px;background:none;color:var(--ink);cursor:pointer}
+#menu svg{width:24px}
+nav.open{display:grid;gap:0;position:absolute;top:100%;left:0;right:0;margin:0;padding:8px max(18px,5vw) 16px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 8px 24px #17122f0f}
+nav.open a{padding:12px 0;border-bottom:1px solid var(--line)}nav.open a:last-child{border:0}
+.pitch .btn{font-size:18px;padding-inline:12px}
+.ask{flex-direction:column;align-items:stretch}
+.matrix td{border-color:var(--line)}
+}
+@media(max-width:680px){
+.matrix tr{border-top:0!important}
+.matrix tbody th:first-child{background:#efedf7;color:var(--ink);text-align:start}
+.matrix :is(td,th){padding:12px 16px}
+}
+[dir=rtl] footer .logo{margin-inline:0;margin-left:auto}
+[dir=rtl] footer p{text-align:right}
+@media(max-width:760px){.who button{font-size:16px;gap:4px;padding-inline:2px}}

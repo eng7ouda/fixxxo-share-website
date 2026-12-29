@@ -5,17 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fixxxo Share</title>
 <meta name="description" content="Your customer plugs the phone into their own PC, and it shows up on yours over USB. One permanent address for all your customers.">
-<meta name="theme-color" content="#2a0f73">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Fixxxo Share">
 <meta property="og:description" content="Your customer's phone, plugged in at their place, working on your PC.">
 <link rel="icon" href="img/logo.png">
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <header><div>
   <a class="logo" href="#top"><img src="img/logo.png" alt="">Fixxxo Share</a>
-  <nav><a href="#how" data-ar="البرنامج">The app</a><a href="#compare" data-ar="المقارنة">Compare</a><a href="#price" data-ar="السعر">Price</a><a href="#download" data-ar="التحميل">Download</a><a href="#faq" data-ar="أسئلة">Questions</a></nav>
+  <nav id="nav"><a href="#how" data-ar="البرنامج">The app</a><a href="#compare" data-ar="المقارنة">Compare</a><a href="#price" data-ar="السعر">Price</a><a href="#download" data-ar="التحميل">Download</a><a href="#faq" data-ar="أسئلة">Questions</a></nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   <button id="lang" type="button">العربية</button>
 </div></header>
 
@@ -23,7 +24,7 @@
 <section class="band hero"><div class="intro">
   <div class="pitch">
     <div class="platform"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor"><path d="M0 2l7-1v7H0zm8-1 9-1v8H8zM0 9h7v7l-7-1zm8 0h9v8l-9-1z"/></svg><span data-ar="مشاركة USB عن بُعد لويندوز">Remote USB for Windows</span></div>
-    <h1><span data-ar="موبايل العميل عنده،">Their phone stays there.</span> <strong data-ar="وشغّال عندك">Work on it here.</strong></h1>
+    <h1><span data-ar="موبايل العميل عنده،">Their phone stays there,</span> <strong data-ar="وشغّال عندك">you work on it here</strong></h1>
     <div>
       <p data-ar="العميل يوصّل موبايله بالـ USB على الكمبيوتر بتاعه، فيظهر على جهازك كأنه متوصل بيه، وتشتغل عليه بأدواتك.">The customer plugs the phone into their own computer. It shows up on yours as a USB device, ready for the tools you already use.</p>
       <div class="go"><a class="btn sun" data-link="buy" data-ar="اشترك على واتساب">Subscribe on WhatsApp</a><a class="btn line" href="#download" data-ar="حمّل البرنامج">Download</a></div>
@@ -96,24 +97,24 @@
   </div>
 </div></section>
 
-<section class="band center" id="direct">
-<h2 data-ar="اسحب بورت العميل بسهولة">Access your customer’s USB port with ease</h2>
-<p class="lead" data-ar="دلوقتي التوصيل مباشر مع Fixxxo Share. ابعت عنوانك للعميل، ولما يوصّل الموبايل هتلاقي البورت عندك.">Connect directly with Fixxxo Share. Send your address to the customer. Once they plug in the phone, its port appears on your PC.</p>
-<h3 data-ar="مش محتاج أي حاجة من دول" >No need for any of these</h3>
-<ul class="extras" dir="ltr">
-<li><div><i style="--icon:url(icons/usb.svg)"></i></div>USB Redirector</li>
-<li><div><i style="--icon:url(icons/link.svg)"></i></div>VirtualHere</li>
-<li><div><svg viewBox="0 0 120 120" aria-hidden="true"><path fill="#4564bc" d="M60 4Q80 17 108 20V55Q108 93 60 116Q12 93 12 55V20Q40 17 60 4"/><path fill="#304890" d="M60 4Q80 17 108 20V55Q108 93 60 116"/><path fill="none" stroke="white" stroke-width="7" d="M44 54V41a16 16 0 0 1 32 0V54"/><rect x="34" y="51" width="52" height="36" rx="7" fill="white"/><circle cx="60" cy="68" r="6" fill="#304890"/></svg></div>VPN</li>
-</ul>
-<a class="jump" href="#compare" data-ar="شوف الفرق ↓">Compare options ↓</a>
+<section class="band" id="direct"><div class="split"><div>
+<h2 data-ar="بورت العميل يظهر على جهازك">Your customer’s USB port, on your PC</h2>
+<p class="lead" data-ar="ابعت عنوانك للعميل، ولما يوصّل الموبايل هتلاقي البورت عندك.">Send your address to the customer. Once they plug in the phone, its port appears on your PC.</p>
+<a class="jump" href="#compare" data-ar="شوف الفرق">Compare options</a></div>
+<div><h3 data-ar="مش محتاج أي حاجة من دول">No need for any of these</h3>
+<ul class="without">
+<li style="--icon:url(icons/usb.svg)"><bdi>USB Redirector</bdi></li>
+<li style="--icon:url(icons/link.svg)"><bdi>VirtualHere</bdi></li>
+<li style="--icon:url(icons/shield.svg)"><bdi>VPN</bdi></li>
+</ul></div></div>
 </section>
 <section class="band soft" id="how">
-  <h2 data-ar="كل عملاءك في شاشة واحدة">All your customers on one screen</h2>
+  <h2 data-ar="كل عملائك في شاشة واحدة">All your customers on one screen</h2>
   <p class="lead" data-ar="دي شاشة الفني زي ما هي في البرنامج. الأسماء والعناوين للعرض بس.">This is the technician's program as it looks. The names and addresses are samples.</p>
   <div class="show">
     <img class="shot" data-shot="tech" width="1000" height="625" alt="The technician's program with three connected customers" data-ar-alt="برنامج الفني وفيه تلات عملاء متصلين">
     <ul class="points">
-      <li><h3 data-ar="عنوان واحد ثابت">One permanent address</h3><p data-ar="تبعته لكل العملاء، ومش بيتغير لما تقفل البرنامج أو الجهاز.">Send the same one to every customer. It stays yours after you close the program or the PC.</p></li>
+      <li><h3 data-ar="عنوان واحد ثابت">One permanent address</h3><p data-ar="تبعته لكل العملاء، ومش بيتغير لما تقفل البرنامج أو الجهاز. بيشتغل 60 دقيقة في المرة، وتمدّه بضغطة.">Send the same one to every customer. It stays yours after you close the program or the PC. It runs 60 minutes at a time, and one press extends it.</p></li>
       <li><h3 data-ar="رقم الـ COM قدامك">The COM number, in sight</h3><p data-ar="أول ما البورت يظهر على جهازك تلاقي رقمه جنب الموبايل.">When the port appears on your PC, its number is shown next to the phone.</p></li>
       <li><h3 data-ar="يدوي أو أوتوماتيك">Manual or automatic</h3><p data-ar="تختار الموبايل بنفسك، أو تسيبه يتوصل لوحده. الأوتوماتيك مفيد مع MTK لأن البورت بيظهر ثواني.">Pick the phone yourself, or let it connect alone. Automatic helps with MTK, whose port shows for seconds only.</p></li>
       <li><h3 data-ar="العميل بيرجع لوحده">Customers come back by themselves</h3><p data-ar="تقبله مرة واحدة، وبعدها بيتصل بيك أول ما يفتح البرنامج.">Accept someone once. After that they reach you as soon as they open their program.</p></li>
@@ -124,7 +125,7 @@
 <section class="band">
   <h2 data-ar="العميل يعرف يعمل إيه في كل خطوة">The customer always knows what to do</h2>
   <p class="lead" data-ar="ملف صغير حوالي 5 ميجا تبعته له. مفيش حاجة يثبّتها بإيده، ومش بيعمل ريستارت للويندوز.">You send them one small file of about 5 MB. There is nothing to install by hand, and it never restarts Windows.</p>
-  <ul class="three">
+  <ul class="three cable">
     <li><img class="shot" data-shot="c1" width="520" height="560" loading="lazy" alt="The customer types the technician's address" data-ar-alt="العميل بيكتب عنوان الفني"><h3 data-ar="يكتب عنوانك">Types your address</h3><p data-ar="أول مرة بس، والبرنامج بيفتكره بعد كده.">Only the first time. The program remembers it.</p></li>
     <li><img class="shot" data-shot="c2" width="520" height="560" loading="lazy" alt="The program says it is ready for the phone" data-ar-alt="البرنامج جاهز ومستني الموبايل"><h3 data-ar="يوصّل الموبايل">Plugs the phone in</h3><p data-ar="اللي بيوصّله بعد الشاشة دي بيظهر عندك على طول.">What they plug in after this screen shows up at your side right away.</p></li>
     <li><img class="shot" data-shot="c3" width="520" height="560" loading="lazy" alt="The program says the phone is being serviced" data-ar-alt="البرنامج بيقول إن الموبايل تحت الصيانة"><h3 data-ar="يسيب الكابل مكانه">Leaves the cable alone</h3><p data-ar="الشاشة بتقوله إنك شغال، وبتقوله لما تخلص.">The screen says that you are working, and when you are done.</p></li>
@@ -141,7 +142,7 @@
   </dl>
 </section>
 
-<section class="band center soft" id="compare">
+<section class="band soft" id="compare">
 <h2 data-ar="إيه الفرق بين Fixxxo Share والبدائل؟">How does Fixxxo Share compare?</h2>
 <p class="lead" data-ar="قارن طريقة توصيل الموبايل والأدوات اللي كل طرف بيستخدمها.">Compare how each option connects the phone and what each person uses.</p>
 <div class="matrix"><table aria-labelledby="feature"><thead><tr><th id="feature" data-ar="المقارنة">Feature</th><th>Fixxxo Share</th><th>USB Redirector</th><th>VirtualHere</th><th data-ar="VPN لوحده">VPN alone</th></tr></thead><tbody><tr><th data-ar="مشاركة USB عن بُعد">Remote USB sharing</th><td><span class="ok" data-ar="✓ نعم">✓ Yes</span></td><td><span class="ok" data-ar="✓ نعم">✓ Yes</span></td><td><span class="ok" data-ar="✓ نعم">✓ Yes</span></td><td><span class="no" data-ar="× لا">× No</span></td></tr>
@@ -150,11 +151,10 @@
 <tr><th data-ar="مين محتاج ترخيص؟">Who needs a licence?</th><td><span data-ar="الفني بس، بكل عملائه">The technician only, for all customers</span></td><td><span data-ar="كمبيوتر العميل، لأن الموبايل متوصل بيه">The customer’s PC, where the phone is plugged in</span></td><td><span data-ar="كمبيوتر العميل. جهاز واحد مجانًا">The customer’s PC. One device is free</span></td><td><span data-ar="حسب الخدمة">Depends on the service</span></td></tr>
 <tr><th data-ar="التوصيل عبر الإنترنت">Over the internet</th><td><span data-ar="جاهز ضمن الاشتراك">Ready, in the subscription</span></td><td><span data-ar="اتصال مباشر أو عكسي (Callback)">Direct or callback connection</span></td><td><span data-ar="خدمة EasyFind باشتراك إضافي، أو فتح بورت في الراوتر">EasyFind for an extra fee, or an open router port</span></td><td><span data-ar="شبكة خاصة">Private network</span></td></tr>
 </tbody></table></div>
-<div class="also"><h3 data-ar="وكمان في Fixxxo Share">Also in Fixxxo Share</h3><ul><li data-ar="رقم الـ COM جنب الموبايل">COM number next to the phone</li><li data-ar="البرنامجين بالعربي والإنجليزي">Both programs in Arabic and English</li><li data-ar="العميل اللي قبلته مرة بيرجع لوحده">Accepted customers return by themselves</li></ul></div>
 <p class="source"><span data-ar="الـ VPN لوحده بيربط الأجهزة على شبكة خاصة، لكنه مش بينقل بورت USB. ونسخة USB Redirector Technician Edition منتج منفصل، وترخيصها على الفني. المقارنة حسب مواقع الشركات في ديسمبر 2026">A VPN alone connects devices over a private network but does not forward USB ports. USB Redirector Technician Edition is a separate product, licensed to the technician. Based on the vendors’ sites in December 2026</span> · <a href="https://www.incentivespro.com/usb-redirector.html" target="_blank" rel="noopener">USB Redirector</a> · <a href="https://www.virtualhere.com/purchase" target="_blank" rel="noopener">VirtualHere</a></p>
 </section>
 <section class="band price" id="price"><div>
-  <p class="num">$15<small data-ar=" / سنة"> / year</small></p>
+  <p class="num">$20<small data-ar=" / سنة"> / year</small></p>
   <div>
     <h2 data-ar="اشتراك واحد للفني، والعميل مش بيدفع">One subscription for you, nothing for your customers</h2>
     <p class="gift" data-ar="مفعّل Fixxxo Static IP؟ Fixxxo Share ليك مجانًا بنفس الـ API Key.">Is your Fixxxo Static IP active? Fixxxo Share is free for you, with the same API key.</p>
@@ -178,10 +178,10 @@
   </section>
 </section>
 
-<section class="band center" id="reviews">
+<section class="band" id="reviews"><div class="ask"><div>
 <h2 data-ar="جرّبت Fixxxo Share؟">Tried Fixxxo Share?</h2>
-<p class="lead" data-ar="احكيلنا الشغل مشي معاك إزاي، سواء كنت فني أو عميل.">Tell us how the job went, whether you are the technician or the customer.</p>
-<a class="btn" data-link="feedback" data-ar="شارك تجربتك على واتساب">Share your experience on WhatsApp</a></section>
+<p class="lead" data-ar="احكيلنا الشغل مشي معاك إزاي، سواء كنت فني أو عميل.">Tell us how the job went, whether you are the technician or the customer.</p></div>
+<a class="btn" data-link="feedback" data-ar="شارك تجربتك على واتساب">Share your experience on WhatsApp</a></div></section>
 <section class="band" id="faq">
   <h2 data-ar="أسئلة بتتسأل كتير">Common questions</h2>
   <div id="questions"></div>
@@ -190,7 +190,7 @@
 
 <footer id="footer"><div>
   <a class="logo" href="#top" dir="ltr"><img src="img/logo.png" alt="">Fixxxo Share</a>
-  <a data-link="whatsapp" data-ar="واتساب">WhatsApp</a><a data-link="telegram" data-ar="تليجرام">Telegram</a><a href="https://www.facebook.com/fixxxo" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:9px;color:#91baff"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#17083f" d="M14 24V15h3l.5-3.5H14V9c0-1 .5-1.5 1.7-1.5H18V4.3C17 4 16 4 15 4c-3 0-5 2-5 5v2.5H7V15h3v9z"/></svg><span data-ar="فيسبوك">Facebook</span></a><a data-link="reseller" data-ar="كن موزع">Become a reseller</a><a data-link="staticip">Fixxxo Static IP</a>
+  <a data-link="whatsapp" data-ar="واتساب">WhatsApp</a><a data-link="telegram" data-ar="تليجرام">Telegram</a><a href="https://www.facebook.com/fixxxo" target="_blank" rel="noopener noreferrer" class="fb"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#17083f" d="M14 24V15h3l.5-3.5H14V9c0-1 .5-1.5 1.7-1.5H18V4.3C17 4 16 4 15 4c-3 0-5 2-5 5v2.5H7V15h3v9z"/></svg><span data-ar="فيسبوك">Facebook</span></a><a data-link="reseller" data-ar="كن موزع">Become a reseller</a><a data-link="staticip">Fixxxo Static IP</a>
   <p dir="ltr">© 2026 Fixxxo</p>
 </div></footer>
 <dialog id="viewer" aria-labelledby="screenTitle">
@@ -199,6 +199,6 @@
 <div class="tools"><button id="prev" data-ar="السابق">Previous</button><b id="count"></b><button id="next" data-ar="التالي">Next</button></div>
 <p id="caption"></p>
 </dialog>
-<script src="site.js?v=10"></script>
+<script src="site.js?v=11"></script>
 </body>
 </html>

@@ -360,3 +360,28 @@ nav.open a{padding:12px 0;border-bottom:1px solid var(--line)}nav.open a:last-ch
 [dir=rtl] footer p{text-align:right}
 @media(max-width:760px){.who button{font-size:16px;gap:4px;padding-inline:2px}}
 @media(min-width:1001px) and (max-width:1300px){#scenes button{font-size:14px;gap:3px;padding-inline:0}.who button{font-size:16px}}
+
+/* v13: both directions. Violet takes a port, green sends a box, the same as in the programs. */
+:root{--send:#0b7a4b}
+#modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+#modes button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:6px 10px;border:2px solid var(--c);border-radius:12px;background:#fff;color:var(--c);font:700 18px/1.2 Zain,"Segoe UI",Tahoma,sans-serif;cursor:pointer;transition:background-color .15s var(--ease)}
+#modes button:hover{background:color-mix(in srgb,var(--c) 8%,#fff)}#modes [aria-pressed=true],#modes [aria-pressed=true]:hover{background:var(--c);color:#fff}
+.in{--c:var(--brand)}.out{--c:var(--send)}
+#modes svg,.ways svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ways{display:grid;gap:12px;margin-top:24px}
+.ways a{display:flex;gap:16px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;text-decoration:none;transition:border-color .15s var(--ease)}.ways a:hover{border-color:var(--c)}
+.ways i{display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:12px;background:var(--c);color:#fff}.ways i svg{width:26px;height:26px}
+.ways b{display:block;font-size:20px;line-height:1.3}.ways span span{color:var(--quiet);font-size:18px;line-height:1.4}
+#boxes .points li:nth-child(1){--icon:url(icons/usb.svg)}#boxes .points li:nth-child(2){--icon:url(icons/refresh-cw.svg)}#boxes .points li:nth-child(3){--icon:url(icons/shield.svg)}#boxes .points li:nth-child(4){--icon:url(icons/link.svg)}
+#boxes .points h3::before{color:var(--send)}
+.try{margin-top:32px!important;padding:16px 20px;border-radius:12px;background:#fff6dc;color:#4a3300;font-size:18px}
+/* The story of the box, in the same picture. */
+.dongle{display:none}.box .home{display:block}.box:is(.s3,.s4) .home{opacity:.28}
+.box:is(.s3,.s4) .there{display:block}.box.s3 .there{animation:connect .65s .5s both}
+.box .packets circle,.box .link path{animation-direction:reverse}
+.box .issue{display:none}.box.s1 .issue,.box.s2 .issue{display:block}
+.box .repair{transform:translate(-362px,0)}.box .done{transform:translate(-372px,-66px)}
+.box.s4 .busy,.box.s4 .cup,.box.s4 .cust .left{animation:none}.box.s4 .typing{animation:tap .28s ease-in-out infinite alternate}
+@media(max-width:1180px) and (min-width:761px){nav{gap:16px;font-size:17px}}
+@media(max-width:520px){#modes button{font-size:16px;gap:6px;padding-inline:4px}#modes svg{width:18px}}
+#boxes+section .cable li::before{background:var(--send)}

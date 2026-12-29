@@ -9,4 +9,4 @@ The website of Fixxxo Share. Static files with no build step: `index.html` at th
 - The program screenshots use sample names and addresses.
 - Font: Zain (licence in `fonts/`). Icons: Lucide and Simple Icons (licences in `icons/`).
 
-The Receiver is downloaded from `files/`. For a new version replace the file and its link in `index.html`.
+Both programs are downloaded from the Google Drive folder in `LINKS` in `site.js`. For a new version replace the files there and the version number in `index.html` (`#download`).

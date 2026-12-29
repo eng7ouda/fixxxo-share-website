@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fixxxo Share</title>
-<meta name="description" content="Your customer plugs the phone into their own PC, and it shows up on yours over USB. One permanent address for all your customers.">
+<meta name="description" content="Take a customer’s USB port on your PC, or send your box or dongle to theirs, over the internet. One permanent address for all your customers.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Fixxxo Share">
-<meta property="og:description" content="Your customer's phone, plugged in at their place, working on your PC.">
+<meta property="og:description" content="Your customer’s USB port on your PC, and your box on theirs.">
 <link rel="icon" href="img/logo.png">
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 <header><div>
   <a class="logo" href="#top"><img src="img/logo.png" alt="">Fixxxo Share</a>
-  <nav id="nav"><a href="#how" data-ar="البرنامج">The app</a><a href="#compare" data-ar="المقارنة">Compare</a><a href="#price" data-ar="السعر">Price</a><a href="#download" data-ar="التحميل">Download</a><a href="#faq" data-ar="أسئلة">Questions</a></nav>
+  <nav id="nav"><a href="#how" data-ar="سحب بورت">Take a port</a><a href="#boxes" data-ar="إرسال بوكس">Send a box</a><a href="#compare" data-ar="المقارنة">Compare</a><a href="#price" data-ar="السعر">Price</a><a href="#download" data-ar="التحميل">Download</a><a href="#faq" data-ar="أسئلة">Questions</a></nav>
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   <button id="lang" type="button">العربية</button>
 </div></header>
@@ -24,14 +24,18 @@
 <section class="band hero"><div class="intro">
   <div class="pitch">
     <div class="platform"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor"><path d="M0 2l7-1v7H0zm8-1 9-1v8H8zM0 9h7v7l-7-1zm8 0h9v8l-9-1z"/></svg><span data-ar="مشاركة USB عن بُعد لويندوز">Remote USB for Windows</span></div>
-    <h1><span data-ar="موبايل العميل عنده،">Their phone stays there,</span> <strong data-ar="وشغّال عندك">you work on it here</strong></h1>
+    <h1><span data-ar="بورت العميل عندك،">Their port on your PC,</span> <strong data-ar="وبوكسك عنده">your box on theirs</strong></h1>
     <div>
-      <p data-ar="العميل يوصّل موبايله بالـ USB على الكمبيوتر بتاعه، فيظهر على جهازك كأنه متوصل بيه، وتشتغل عليه بأدواتك.">The customer plugs the phone into their own computer. It shows up on yours as a USB device, ready for the tools you already use.</p>
+      <p data-ar="اسحب بورت موبايل العميل واشتغل عليه بأدواتك، أو ابعتله بوكس أو دونجل متوصل عندك يشتغل بيه عنده. الاتنين عبر الإنترنت.">Take the port of a customer’s phone and work on it with your tools, or send them a box or dongle that is plugged in at your place. Both over the internet.</p>
       <div class="go"><a class="btn sun" data-link="buy" data-ar="اشترك على واتساب">Subscribe on WhatsApp</a><a class="btn line" href="#download" data-ar="حمّل البرنامج">Download</a></div>
     </div>
   </div>
 
   <div id="story" class="s1">
+    <div id="modes" role="group" aria-label="Direction">
+      <button type="button" class="in" data-mode="port"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="11" y="2" width="11" height="20" rx="2.5"/><path d="M15 18.5h3M8 12H2m3-3-3 3 3 3"/></svg><span data-ar="سحب بورت من العميل">Take a port</span></button>
+      <button type="button" class="out" data-mode="box"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="12" height="15" rx="2.5"/><path d="M5 7V2h6v5M17 14h5m-2.5-3 3 3-3 3"/></svg><span data-ar="إرسال بوكس للعميل">Send a box</span></button>
+    </div>
     <div id="stage">
       <svg viewBox="0 0 1000 540" role="img" aria-labelledby="tell">
         <defs>
@@ -62,6 +66,7 @@
         <path d="M296 376h40v54h-40z" fill="#4a3a78"/><path d="M272 420h88v10h-88z" fill="#2a0f73"/><rect x="245" y="224" width="142" height="154" rx="10" fill="#17083f"/>
 <image id="clientDisplay" x="252" y="231" width="128" height="140" href="img/c1-en.webp"/>
         <g class="cust"><g class="person"><g class="arm right" style="transform-origin:200px 350px"><g class="typing"><path d="M200 350l38 60" stroke="#1f8a6a" stroke-width="30" stroke-linecap="round"/><circle cx="244" cy="418" r="16" fill="#d99a6c"/></g></g></g></g>
+        <g class="dongle there"><path d="M352 392h14v-14h-14z" fill="#e8e4f5"/><rect x="344" y="391" width="30" height="39" rx="6" fill="#12a150"/><path d="M353 403h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
         <g class="plug"><path d="M425 424v32c0 24-108 24-108-26" fill="none" stroke="#17083f" stroke-width="7"/><rect x="414" y="414" width="22" height="18" rx="4" fill="#17083f"/></g>
         <g class="phone"><rect x="398" y="322" width="54" height="96" rx="11" fill="#17083f"/><rect x="404" y="329" width="42" height="82" rx="6" fill="#8766d3"/><path d="M404 380l42-36v61a6 6 0 0 1-6 6h-30a6 6 0 0 1-6-6z" fill="#a98bff"/></g>
         <g class="cup"><path d="M42 396h34v34H50a8 8 0 0 1-8-8z" fill="#fff"/><path d="M42 402h-8a8 8 0 0 0 0 16h8" fill="none" stroke="#fff" stroke-width="6"/><path d="M42 396h34v7H42z" fill="#a8421a"/></g>
@@ -78,6 +83,7 @@
         </g>
         <path d="M540 430h450v14H540z" fill="#17083f"/><path d="M540 444h450v86H540z" fill="#4a27ac" clip-path="url(#rb)"/>
         <path d="M684 376h40v54h-40z" fill="#4a3a78"/><path d="M660 420h88v10h-88z" fill="#2a0f73"/><rect x="572" y="230" width="224" height="148" rx="10" fill="#17083f"/><image id="techDisplay" x="580" y="238" width="208" height="132" href="img/t0-en.webp"/>
+        <g class="dongle home"><path d="M573 392h14v-14h-14z" fill="#e8e4f5"/><rect x="565" y="391" width="30" height="39" rx="6" fill="#12a150"/><path d="M574 403h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
         <g class="done" transform="translate(28 -60)"><circle cx="748" cy="300" r="22" fill="#19a566"/><path d="M738 301l7 8 14-17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
         <g class="person"><g class="arm left" style="transform-origin:800px 350px"><g class="busy"><path d="M800 350l-36 60" stroke="#2a0f73" stroke-width="30" stroke-linecap="round"/><circle cx="759" cy="418" r="16" fill="#b97648"/></g></g></g>
 
@@ -98,18 +104,22 @@
 </div></section>
 
 <section class="band" id="direct"><div class="split"><div>
-<h2 data-ar="بورت العميل يظهر على جهازك">Your customer’s USB port, on your PC</h2>
-<p class="lead" data-ar="ابعت عنوانك للعميل، ولما يوصّل الموبايل هتلاقي البورت عندك.">Send your address to the customer. Once they plug in the phone, its port appears on your PC.</p>
-<a class="jump" href="#compare" data-ar="شوف الفرق">Compare options</a></div>
+<h2 data-ar="اتجاهين من نفس البرنامج">Two directions, one program</h2>
+<p class="lead" data-ar="العميل بيفتح برنامج واحد ويختار، وإنت بتبدّل بينهم من فوق.">Your customer opens one program and picks. You switch between the two at the top of yours.</p>
+<ul class="ways">
+<li><a class="in" href="#how"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="11" y="2" width="11" height="20" rx="2.5"/><path d="M15 18.5h3M8 12H2m3-3-3 3 3 3"/></svg></i><span><b data-ar="سحب بورت من العميل">Take a customer’s port</b><span data-ar="الموبايل متوصل عند العميل، والبورت يظهر على جهازك.">The phone is plugged in at the customer, and its port appears on your PC.</span></span></a></li>
+<li><a class="out" href="#boxes"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="12" height="15" rx="2.5"/><path d="M5 7V2h6v5M17 14h5m-2.5-3 3 3-3 3"/></svg></i><span><b data-ar="إرسال بوكس للعميل">Send a box to the customer</b><span data-ar="البوكس أو الدونجل متوصل عندك، ويظهر على كمبيوتر العميل.">Your box or dongle is plugged in at your place, and appears on the customer’s PC.</span></span></a></li>
+</ul></div>
 <div><h3 data-ar="مش محتاج أي حاجة من دول">No need for any of these</h3>
 <ul class="without">
 <li style="--icon:url(icons/usb.svg)"><bdi>USB Redirector</bdi></li>
 <li style="--icon:url(icons/link.svg)"><bdi>VirtualHere</bdi></li>
 <li style="--icon:url(icons/shield.svg)"><bdi>VPN</bdi></li>
-</ul></div></div>
+</ul>
+<a class="jump" href="#compare" data-ar="شوف الفرق">Compare options</a></div></div>
 </section>
 <section class="band soft" id="how">
-  <h2 data-ar="كل عملائك في شاشة واحدة">All your customers on one screen</h2>
+  <h2 data-ar="اسحب بورت أي عميل من شاشة واحدة">Take any customer’s port from one screen</h2>
   <p class="lead" data-ar="دي شاشة الفني زي ما هي في البرنامج. الأسماء والعناوين للعرض بس.">This is the technician's program as it looks. The names and addresses are samples.</p>
   <div class="show">
     <img class="shot" data-shot="tech" width="1000" height="625" alt="The technician's program with three connected customers" data-ar-alt="برنامج الفني وفيه تلات عملاء متصلين">
@@ -124,12 +134,37 @@
 
 <section class="band">
   <h2 data-ar="العميل يعرف يعمل إيه في كل خطوة">The customer always knows what to do</h2>
-  <p class="lead" data-ar="ملف صغير حوالي 5 ميجا تبعته له. مفيش حاجة يثبّتها بإيده، ومش بيعمل ريستارت للويندوز.">You send them one small file of about 5 MB. There is nothing to install by hand, and it never restarts Windows.</p>
+  <p class="lead" data-ar="ملف واحد تبعته له، يفتحه ويختار «إرسال بورت». مفيش حاجة يثبّتها بإيده.">You send them one file. They open it and pick “Send a USB port”. There is nothing to install by hand.</p>
   <ul class="three cable">
     <li><img class="shot" data-shot="c1" width="520" height="560" loading="lazy" alt="The customer types the technician's address" data-ar-alt="العميل بيكتب عنوان الفني"><h3 data-ar="يكتب عنوانك">Types your address</h3><p data-ar="أول مرة بس، والبرنامج بيفتكره بعد كده.">Only the first time. The program remembers it.</p></li>
     <li><img class="shot" data-shot="c2" width="520" height="560" loading="lazy" alt="The program says it is ready for the phone" data-ar-alt="البرنامج جاهز ومستني الموبايل"><h3 data-ar="يوصّل الموبايل">Plugs the phone in</h3><p data-ar="اللي بيوصّله بعد الشاشة دي بيظهر عندك على طول.">What they plug in after this screen shows up at your side right away.</p></li>
     <li><img class="shot" data-shot="c3" width="520" height="560" loading="lazy" alt="The program says the phone is being serviced" data-ar-alt="البرنامج بيقول إن الموبايل تحت الصيانة"><h3 data-ar="يسيب الكابل مكانه">Leaves the cable alone</h3><p data-ar="الشاشة بتقوله إنك شغال، وبتقوله لما تخلص.">The screen says that you are working, and when you are done.</p></li>
   </ul>
+</section>
+
+<section class="band soft" id="boxes">
+  <h2 data-ar="بوكساتك تشتغل عند العميل">Your boxes, working at the customer’s</h2>
+  <p class="lead" data-ar="ركّب البوكس أو الدونجل في جهازك، ويظهر لكل العملاء اللي قبلتهم. اللي يسحبه الأول ياخده.">Plug a box or dongle into your PC and every customer you accepted sees it. The first to take it has it.</p>
+  <div class="show">
+    <img class="shot" data-shot="boxes" width="1000" height="625" loading="lazy" alt="The technician's program with four boxes, two of them with customers" data-ar-alt="برنامج الفني وفيه أربع بوكسات، اتنين منهم مع عملاء">
+    <ul class="points">
+      <li><h3 data-ar="كل بوكس باسمه وصورته">Each box with its name and picture</h3><p data-ar="غيّر الاسم والصورة، والعميل يشوفهم عنده. والقفل بيخفي أي بوكس مش عايزه يظهر.">Change both, and the customer sees them too. The lock hides a box you want to keep to yourself.</p></li>
+      <li><h3 data-ar="30 دقيقة لكل بوكس">30 minutes for each box</h3><p data-ar="العداد قدامك وقدام العميل. في آخر 5 دقايق بيحمّر ويرن، وضغطة واحدة بتزوّد الوقت.">Both of you see the time run. It turns red and rings for the last five minutes, and one press adds more.</p></li>
+      <li><h3 data-ar="عارف كل بوكس مع مين">You know who has what</h3><p data-ar="اسم العميل والـ IP بتاعه ومن إمتى، وسجل بكل اللي استلموا. وتقدر تسحب البوكس في أي وقت.">The customer’s name, IP and start time, with a history of everyone who had it. Take a box back whenever you want.</p></li>
+      <li><h3 data-ar="كذا بوكس مع كذا عميل">Several boxes, several customers</h3><p data-ar="كل بوكس مع عميل مختلف في نفس الوقت، وكل عميل معاه بوكس واحد بس.">Different boxes work at different customers at once, one box for each customer.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <h2 data-ar="العميل يسحب البوكس بنفسه">The customer takes the box alone</h2>
+  <p class="lead" data-ar="من نفس برنامج العميل، يختار «سحب بوكس أو دونجل».">In the same client program, they pick “Receive a box or dongle”.</p>
+  <ul class="three cable">
+    <li><img class="shot" data-shot="r1" width="520" height="560" loading="lazy" alt="The customer types the technician's address to receive a box" data-ar-alt="العميل بيكتب عنوان الفني عشان يسحب بوكس"><h3 data-ar="يكتب عنوانك">Types your address</h3><p data-ar="نفس العنوان الثابت، وإنت توافق مرة واحدة.">The same permanent address. You accept them once.</p></li>
+    <li><img class="shot" data-shot="r2" width="520" height="560" loading="lazy" alt="A list of four boxes, each with a Take button" data-ar-alt="قايمة بأربع بوكسات وجنب كل واحد زر سحب"><h3 data-ar="يسحب البوكس">Takes a box</h3><p data-ar="بيشوف المتاح والمستخدم، ويدوس سحب على اللي محتاجه.">They see which ones are free and press Take on the one they need.</p></li>
+    <li><img class="shot" data-shot="r3" width="520" height="560" loading="lazy" alt="The customer has a box, with the time left and a Return button" data-ar-alt="البوكس مع العميل، وجنبه الوقت المتبقي وزر الإرجاع"><h3 data-ar="يشتغل ويرجّعه">Works, then returns it</h3><p data-ar="يدوس إرجاع لما يخلص. ولو نسي، البوكس بيرجعلك لما الوقت يخلص.">They press Return when done. If they forget, it comes back to you when the time is up.</p></li>
+  </ul>
+  <p class="try" data-ar="العميل محتاج تعريف البوكس وبرنامجه عنده. وفيه برامج بوكسات بترفض الأجهزة المتشاركة، فجرّب البوكس بتاعك مرة قبل ما تعتمد عليه.">The customer needs the box’s own driver and software. Some box software refuses shared devices, so try yours once before you rely on it.</p>
 </section>
 
 <section class="band">
@@ -165,17 +200,12 @@
 
 <section class="band deep" id="download">
   <h2 data-ar="برنامجين في تحميل واحد">Two programs, one download</h2>
+  <p class="lead" data-ar="Fixxxo Share 1.0، أول نسخة رسمية.">Fixxxo Share 1.0, the first official release.</p>
   <div class="pair">
     <section><h3 dir="ltr">Fixxxo Share Technician</h3><p data-ar="ليك إنت. افتحه، اكتب الـ API Key، وابعت العنوان اللي هيظهر.">For you. Open it, type your API key and send the address it shows.</p><small data-ar="ويندوز 10 (1903) أو أحدث، ‎64-bit‎">Windows 10 (1903) or newer, 64-bit</small></section>
-    <section><h3 dir="ltr">Fixxxo Share Client</h3><p data-ar="للعميل. ابعتهوله زي ما هو، حجمه حوالي 5 ميجا.">For the customer. Send it as it is, about 5 MB.</p><small data-ar="ويندوز 10 (1809) أو أحدث، ‎64-bit‎">Windows 10 (1809) or newer, 64-bit</small></section>
+    <section><h3 dir="ltr">Fixxxo Share Client</h3><p data-ar="للعميل. ملف واحد لإرسال البورت وسحب البوكس، ابعتهوله زي ما هو.">For the customer. One file for sending a port and receiving a box. Send it as it is.</p><small data-ar="ويندوز 10 (1903) أو أحدث، ‎64-bit‎. لإرسال البورت بس يكفي 1809">Windows 10 (1903) or newer, 64-bit. 1809 is enough for sending a port</small></section>
   </div>
   <div class="go"><a class="btn sun" data-link="download" data-ar="حمّل من Google Drive">Download from Google Drive</a><a class="btn line" data-link="telegram" data-ar="قناة تليجرام للتحديثات">Updates on Telegram</a></div>
-  <section class="extra" id="receiver">
-    <div><h3><bdi dir="ltr">Fixxxo Share Receiver</bdi> <span class="tag" data-ar="جديد · نسخة تجريبية">New · trial version</span></h3>
-    <p data-ar="للاتجاه العكسي: جهاز USB متوصل عندك يظهر على كمبيوتر العميل. العميل يفتحه ويكتب عنوانك، وإنت تختار الجهاز اللي تشاركه.">For the other direction: a USB device plugged in at your PC appears on the customer’s PC. The customer opens it and types your address, and you pick the device to share.</p>
-    <small data-ar="للعميل، حوالي 26 ميجا. محتاج عندك Technician 0.9.6 أو أحدث. ويندوز 10 (1903) أو أحدث، ‎64-bit‎">For the customer, about 26 MB. You need Technician 0.9.6 or newer. Windows 10 (1903) or newer, 64-bit</small></div>
-    <a class="btn line" href="files/Fixxxo-Share-Receiver-0.9.6.zip" download data-ar="حمّل Receiver">Download Receiver</a>
-  </section>
 </section>
 
 <section class="band" id="reviews"><div class="ask"><div>
@@ -199,6 +229,6 @@
 <div class="tools"><button id="prev" data-ar="السابق">Previous</button><b id="count"></b><button id="next" data-ar="التالي">Next</button></div>
 <p id="caption"></p>
 </dialog>
-<script src="site.js?v=12"></script>
+<script src="site.js?v=13"></script>
 </body>
 </html>
